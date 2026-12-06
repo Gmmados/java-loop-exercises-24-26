@@ -15,7 +15,6 @@ University assignment solutions for Java while-loop and do-while exercises.
 Each exercise is a standalone Java program. For example, from the repository root:
 
 ```bash
-cd exercise-24
 javac Main.java
 java Main
 ```
